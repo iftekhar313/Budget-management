@@ -2,10 +2,11 @@
 /node_modules
 /public/storage
 /storage/*.key
-.env
-.env.*
 .idea
-.vscode
 .DS_Store
 .phpunit.result.cache
 *.log
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
